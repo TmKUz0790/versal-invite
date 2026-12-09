@@ -2,3 +2,4 @@ node_modules/
 seats.local.txt
 stol-havolalari.txt
 *.xlsx
+poster/
