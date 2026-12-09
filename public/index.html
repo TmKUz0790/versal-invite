@@ -134,6 +134,8 @@ footer::before{content:'';position:absolute;top:-1px;left:50%;transform:translat
 footer img{height:42px;width:auto;margin-bottom:1.2rem}
 footer .script{font-size:1.9rem;margin:0 0 .3rem}
 footer p{color:var(--ink-soft)}
+footer .dev{margin-top:1.6rem;font-family:'Cinzel',serif;font-size:.68rem;letter-spacing:.22em;color:var(--ink-soft)}
+footer .dev a{color:var(--gold-dark);text-decoration:none;border-bottom:1px solid var(--gold-light)}
 footer .small{font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.3em;margin-top:.8rem;color:var(--gold-dark)}
 
 @media(max-width:600px){
@@ -193,7 +195,7 @@ footer .small{font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.3em;ma
     <h1 class="gold-text">TANTANALI KECHA</h1>
     <svg class="ornament"><use href="#orn"/></svg>
     <p class="invite-text">Birgalikda bosib o'tilgan yo'l, o'zaro ishonch va mustahkam hamkorlik sharafiga bag'ishlangan oqshomimizga Sizni samimiy taklif etamiz.</p>
-    <p class="date-line">21 DEKABR 2026 · 18:00</p>
+    <p class="date-line">21 DEKABR 2026 · 17:30</p>
     <a id="seat-badge" class="seat-badge" href="#joy" hidden>SIZNING STOLINGIZ <b>№ <span></span></b></a>
 
     <div class="countdown">
@@ -281,7 +283,7 @@ footer .small{font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.3em;ma
       <h3>MANZIL</h3>
       <p class="big">Versal</p>
       <p>Toshkent shahri</p>
-      <span class="pill">21 DEKABR · 18:00</span><br>
+      <span class="pill">21 DEKABR · 17:30</span><br>
       <a class="link-btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/Versal+Tashkent">XARITADA OCHISH</a>
     </div>
     <div class="card">
@@ -319,12 +321,6 @@ footer .small{font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.3em;ma
       <div class="ev">
         <h4>Tantanali ochilish</h4>
         <p>Kechaning rasmiy ochilishi va tabrik so'zlari</p>
-      </div>
-    </li>
-    <li>
-      <div class="time gold-text"></div>
-      <div class="ev">
-        <h4>AKFA Comfort yangi modellari taqdimoti</h4>
       </div>
     </li>
     <li class="hl">
@@ -424,10 +420,11 @@ footer .small{font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.3em;ma
   <img src="akfa-logo.png" alt="AKFA">
   <p class="script">Sizni intizorlik bilan kutamiz</p>
   <p>Ishonchingiz va hamkorligingiz uchun minnatdormiz.<br>Hurmat bilan, AKFA Comfort jamoasi</p>
+  <p class="dev">DASTURCHI: <a href="https://t.me/everest_evo" target="_blank" rel="noopener">TEMURMALIK KUDRATOV</a></p>
 </footer>
 
 <script>
-var T=new Date('2026-12-21T18:00:00+05:00').getTime(),D=document.getElementById('days'),H=document.getElementById('hours'),M=document.getElementById('minutes'),S=document.getElementById('seconds');
+var T=new Date('2026-12-21T17:30:00+05:00').getTime(),D=document.getElementById('days'),H=document.getElementById('hours'),M=document.getElementById('minutes'),S=document.getElementById('seconds');
 function tick(){var d=T-Date.now();if(d<=0){D.textContent=H.textContent=M.textContent=S.textContent='0';return}D.textContent=Math.floor(d/864e5);H.textContent=Math.floor(d%864e5/36e5);M.textContent=Math.floor(d%36e5/6e4);S.textContent=Math.floor(d%6e4/1e3)}
 tick();setInterval(tick,1000);
 (function(){
